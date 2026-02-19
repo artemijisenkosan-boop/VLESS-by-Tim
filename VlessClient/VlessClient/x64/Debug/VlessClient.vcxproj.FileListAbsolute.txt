@@ -1,0 +1,3 @@
+C:\Users\Tim\Desktop\vpn\VlessClient\VlessClient\x64\Debug\VlessClient.vcxproj.AssemblyReference.cache
+C:\Users\Tim\Desktop\vpn\VlessClient\VlessClient\x64\Debug\VlessClient.MyForm.resources
+C:\Users\Tim\Desktop\vpn\VlessClient\VlessClient\x64\Debug\VlessClient.vcxproj.GenerateResource.cache
